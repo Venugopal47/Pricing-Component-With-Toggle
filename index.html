@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="./output.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <title>Pricing Component With Toggle</title>
+</head>
+<body class="flex justify-center items-center bg-[url(./images/bg-top.svg),url(./images/bg-bottom.svg)] bg-blue-50 min-h-screen">
+  <main class="w-[90%] md:w-[80%] my-10 lg:my-0">
+    <header class="flex flex-col items-center mb-16">
+      <h1 class="text-3xl font-[700] text-gray650 md:text-5xl mb-10">Our Pricing</h1>
+      <div class="flex space-x-6 items-center">
+        <label class="text-xl font-[700] text-gray650" for="annually">Anually</label>
+        <label class="toggle relative w-[4rem] h-[2rem] hover:cursor-pointer">
+          <input id="inputBox" class="w-0 h-0 opacity-0" type="checkbox" />
+          <div class="slider absolute inset-0 bg-to rounded-full hover:bg-from"></div>
+          <div class="slider-button absolute w-[1.5rem] h-[1.5rem] top-1/2 -translate-y-1/2 right-2 bg-white rounded-full"></div>
+        </label>
+        <label class="text-xl font-[700] text-gray650" for="monthly">Monthly</label>
+      </div>
+    </header>
+    <section class="flex flex-col space-y-6 items-center lg:flex-row lg:space-y-0 lg:justify-center">
+      <div class="bg-white p-6 flex flex-col space-y-8 text-center rounded-lg w-[min(25rem,100%)] lg:w-[min(33.33%,25rem)]">
+        <h2 class="title text-xl text-gray650 font-[700]">Basic</h2>
+        <p class="cost text-gray700 font-[700] flex items-center justify-center gap-1 text-4xl">&dollar;<span class="monthly text-7xl">19.99</span><span class="hidden annually text-7xl">199.99</span></p>
+        <div class="flex flex-col space-y-4 text-center">
+          <hr class="border-t-gray650">
+          <p class="text-gray650 font-[700]">500 GB Storage</p>
+          <hr class="border-t-gray650">
+          <p class="text-gray650 font-[700]">2 Users Allowed</p>
+          <hr class="border-t-gray650">
+          <p class="text-gray650 font-[700]">Send up to 3 GB</p>
+          <hr class="border-t-gray650">
+        </div>
+        <a class="rounded-lg bg-gradient-to-br from-from to-to text-blue50 font-[700] tracking-[0.1rem] uppercase flex justify-center items-center py-3 hover:cursor-pointer hover:bg-none hover:border hover:border-gray650 hover:text-to" href="#learnMore">Learn More</a>
+      </div>
+      <div class="bg-gradient-to-b from-from to-to p-6 flex flex-col space-y-8 text-center rounded-lg w-[min(25rem,100%)] lg:w-[min(33.33%,25rem)] lg:py-12">
+        <h2 class="title text-xl text-blue50 font-[700]">Professional</h2>
+        <p class="cost text-blue50 font-[700] flex items-center justify-center gap-1 text-4xl">&dollar;<span class="monthly text-7xl">24.99</span><span class="hidden annually text-7xl">249.99</span></p>
+        <div class="flex flex-col space-y-4 text-center">
+          <hr class="border-t-blue50">
+          <p class="text-blue50 font-[700]">1 TB Storage</p>
+          <hr class="border-t-blue50">
+          <p class="text-blue50 font-[700]">5 Users Allowed</p>
+          <hr class="border-t-blue50">
+          <p class="text-blue50 font-[700]">Send up to 10 GB</p>
+          <hr class="border-t-blue50">
+        </div>
+        <a class="rounded-lg bg-blue50 text-to font-[700] tracking-[0.1rem] uppercase flex justify-center items-center py-3 hover:cursor-pointer hover:bg-to hover:border hover:border-blue50 hover:text-blue50" href="#learnMore">Learn More</a>
+      </div>
+      <div class="bg-white p-6 flex flex-col space-y-8 text-center rounded-lg w-[min(25rem,100%)] lg:w-[min(33.33%,25rem)]">
+        <h2 class="title text-xl text-gray650 font-[700]">Master</h2>
+        <p class="cost text-gray700 font-[700] flex items-center justify-center gap-1 text-4xl">&dollar;<span class="monthly text-7xl">39.99</span><span class="hidden annually text-7xl">399.99</span></p>
+        <div class="flex flex-col space-y-4 text-center">
+          <hr class="border-t-gray650">
+          <p class="text-gray650 font-[700]">2 TB Storage</p>
+          <hr class="border-t-gray650">
+          <p class="text-gray650 font-[700]">10 Users Allowed</p>
+          <hr class="border-t-gray650">
+          <p class="text-gray650 font-[700]">Send up to 20 GB</p>
+          <hr class="border-t-gray650">
+        </div>
+        <a class="rounded-lg bg-gradient-to-br from-from to-to text-blue50 font-[700] tracking-[0.1rem] uppercase flex justify-center items-center py-3 hover:cursor-pointer hover:bg-none hover:border hover:border-gray650 hover:text-to" href="#learnMore">Learn More</a>
+      </div>
+    </section>
+  </main>
+  <script src="./index.js"></script>
+
+  <!-- 
+
+
+  &dollar;199.99
+  
+  
+  &dollar;249.99
+
+
+  &dollar;399.99
+  -->
+
+</body>
+</html>
