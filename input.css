@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme{
+    --default-font-family:"Montserrat", sans-serif;
+    --color-from: hsl(237, 73%, 79%);
+    --color-to: hsl(238, 63%, 64%);
+    --color-blue50: hsl(240, 78%, 98%);
+    --color-gray650: hsl(233, 13%, 49%);
+    --color-gray700: hsl(232, 13%, 33%);
+}
+
+html{
+    font-size: 0.938rem;
+}
+
+body{
+    background-repeat: no-repeat,no-repeat;
+    background-position: right top,bottom left;
+}
